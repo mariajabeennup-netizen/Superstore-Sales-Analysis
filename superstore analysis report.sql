@@ -1,0 +1,26 @@
+CREATE TABLE superstore (
+    row_id INTEGER PRIMARY KEY,
+    order_id VARCHAR(30),
+    order_date VARCHAR(20),
+    ship_date VARCHAR(20),
+    ship_mode VARCHAR(30),
+    customer_id VARCHAR(20),
+    customer_name VARCHAR(100),
+    segment VARCHAR(30),
+    country VARCHAR(50),
+    region VARCHAR(20),
+    state VARCHAR(50),
+    city VARCHAR(50),
+    postal_code VARCHAR(20),
+    product_id VARCHAR(30),
+    category VARCHAR(50),
+    sub_category VARCHAR(50),
+    product_name TEXT,
+    quantity INTEGER,
+    product_amount_per_unit NUMERIC(12, 4),
+    before_discount_total_price NUMERIC(12, 4),
+    discount VARCHAR(20),
+    after_discount_total_price NUMERIC(12, 4),
+    profit NUMERIC(12, 4)
+);
+SELECT * FROM sup
