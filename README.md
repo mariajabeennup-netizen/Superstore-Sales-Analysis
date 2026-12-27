@@ -1,6 +1,5 @@
 # Superstore-Sales-Analysis
 End-to-end Data Analytics Project using Excel, Python, SQL and Power BI to analyze sales and profitability.
-# 📊 Superstore Sales Analysis | End-to-End Data Analytics Project
 
 ## 📌 Project Overview
 This project analyzes the Sample Superstore dataset to understand why high sales do not always lead to high profits. I used data analysis techniques to identify business problems, investigate their causes, and suggest solutions to improve profitability.
